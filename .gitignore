@@ -1,0 +1,29 @@
+
+# Python environments
+.venv/
+.venv-1/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Challenge data and generated outputs
+dataset/
+submission/
+submission-stage/
+chat_transcript/
+evaluation/llm_usage.json
+*.zip
+output.csv
+log.txt
+**/log.txt
+problem_statement.md
+SUBMISSION.md
+agent_trace_instructions.md
